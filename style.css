@@ -1,0 +1,71 @@
+/* Toggle button */
+#themeToggle {
+    position: fixed;
+    top: 15px;
+    right: 0%;
+    transform: translateX(-50%);
+    padding: 10px 18px;
+    border: none;
+
+    cursor: pointer;
+    background-color: #3d4249;
+    color: white;
+    font-size: 14px;
+}
+
+
+/* ---------- DARK MODE ---------- */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode header {
+    background-color: #121212;
+}
+
+body.dark-mode h2 {
+    color: #d7dde1;
+}
+
+body.dark-mode section {
+    background-color: #121212;
+}
+
+body.dark-mode p,
+body.dark-mode li {
+    color: #d0d0d0;
+}
+
+body.dark-mode #themeToggle {
+    background-color: #f4f4f4;
+    color: #121212;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* MAIN CENTER CONTAINER */
+.container {
+    max-width: 900px;       /* controls width */
+    margin: 40px auto;      /* centers the content */
+    padding: 20px;
+}
+
+/* HEADINGS */
+h1 {
+    color: #1a4d2e;
+    text-align: center;
+}
+
+h2 {
+    color: #2e7d32;
+    margin-top: 30px;
+}
+
+/* CONTENT COLOR */
+p, li {
+    color: #333;
+    line-height: 1.6;
+}
